@@ -22,7 +22,7 @@ This repository contains my solutions to Data Structures and Algorithms problems
 | No. | Topic | Status |
 |---|---|---|
 | 1 | Arrays | 🟡 In Progress |
-| 2 | Strings | ⏳ Upcoming |
+| 2 | Strings | 🟡 In Progress  |
 | 3 | Searching and Sorting | ⏳ Upcoming |
 | 4 | Linked Lists | ⏳ Upcoming |
 | 5 | Stacks and Queues | ⏳ Upcoming |
