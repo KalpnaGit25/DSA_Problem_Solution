@@ -1,4 +1,9 @@
-//Sorted + 2Pointer.....
+/*
+Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0.
+
+Notice that the solution set must not contain duplicate triplets.
+*/
+
 
 import java.util.*;
 
@@ -54,3 +59,27 @@ class Solution {
         return result;
     }
 }
+
+//The main Logic of 3Sum Problem.......[ Sort → Fix One → Two Pointers → Check Sum → Skip Duplicates → Return ]
+
+/*
+Problem: 3Sum (LeetCode 15)
+
+Approach: Sorting + Two Pointers
+
+Important Concepts:
+1. Sorting
+2. Fixed Pointer
+3. Two Pointers
+4. Duplicate Handling
+5. List of Lists
+
+Time Complexity: O(n²)
+Auxiliary Space: O(log n) for sorting stack
+
+Pattern: Two Pointers
+*/
+
+
+
+
