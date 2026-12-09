@@ -57,3 +57,26 @@ class Solution {
         }
     }
 }
+
+/*
+ 73. Set Matrix Zeroes
+
+Pattern: Matrix / In-place Modification
+
+Approach:
+- Use the first row and first column as markers.
+- Store whether the first row and first column originally contain zero using two boolean variables.
+- Traverse the remaining matrix.
+- If matrix[i][j] == 0, mark:
+  - matrix[i][0] = 0, (row marker)
+  - matrix[0][j] = 0, (column marker)
+- Traverse again and update elements based on markers.
+- Finally, update the first row and first column using the boolean flags.
+
+Complexity:
+- Time: O(m × n)
+- Space: O(1) auxiliary space.
+
+Key Learning:
+Use the first row and column to store zero markers instead of creating extra arrays.
+    */
