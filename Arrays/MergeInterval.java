@@ -32,6 +32,32 @@ class Solution {
 }
 
 
+
+
+
+
 /*
+ 56. Merge Intervals
+
+Pattern: Sorting + Greedy
+
+Approach:
+1. Sort intervals by starting point.
+2. Create a result list.
+3. Traverse each interval.
+4. If the result is empty or there is no overlap, add the interval.
+5. Otherwise, merge by updating the end value using `Math.max()`.
+
+Important Conditions:
+
+- No overlap: `last[1] < current[0]`
+- Overlap: `current[0] <= last[1]`
+- Merge: `last[1] = Math.max(last[1], current[1])`
+
+Complexity:
+- Time: O(n log n)
+- Space: O(n)
+
+Key Learning: Sorting makes overlapping intervals consecutive, allowing us to merge them in one traversal.
 
 */
