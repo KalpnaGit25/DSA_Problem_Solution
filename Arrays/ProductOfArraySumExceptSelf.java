@@ -46,3 +46,19 @@ class Solution {
         }
     }
 }
+
+### 238. Product of Array Except Self
+
+**Approach:** Prefix & Suffix Product
+
+- Calculate prefix products using the answer array.
+- Traverse backwards to calculate suffix products.
+- Multiply prefix and suffix to get the final answer.
+- No division operation used.
+- Handles zero and negative numbers.
+
+**Complexity:**
+- Time: O(n)
+- Auxiliary Space: O(1) (excluding output array).
+
+**Key Learning:** Use prefix and suffix products to avoid repeated multiplication.
