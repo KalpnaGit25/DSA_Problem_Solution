@@ -26,3 +26,26 @@ class Solution {
         return dp[n];
     }
 }
+
+
+
+
+### 139. Word Break
+
+- **Approach:** Dynamic Programming + HashSet.
+- Store dictionary words in a HashSet for efficient lookup.
+- Create a boolean DP array of size `n + 1`.
+- Initialize `dp[0] = true` (empty string).
+- Check every possible partition of the string.
+- If `dp[j]` is true and `s.substring(j, i)` exists in the dictionary, mark `dp[i] = true`.
+- Return `dp[n]`.
+
+**Key Learning:**
+- Prefix-based Dynamic Programming.
+- String partitioning.
+- HashSet lookup.
+- Reusing dictionary words is allowed.
+
+**Time Complexity:** O(n² × m) for this implementation.
+
+**Space Complexity:** O(n + d), excluding substring-related temporary allocations.
