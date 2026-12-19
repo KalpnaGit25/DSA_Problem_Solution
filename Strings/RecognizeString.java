@@ -44,3 +44,34 @@ class Solution {
         return result.toString();
     }
 }
+
+
+/*
+
+LeetCode 767 – Reorganize String
+
+Pattern: Greedy + Max Heap (PriorityQueue)
+
+Approach / Logic:
+- Count the frequency of each character.
+- Store characters with their frequencies in a Max Heap.
+- Always pick the character with the highest frequency.
+- Add it to the result and temporarily hold it.
+- Insert the previously used character back into the heap if its frequency is greater than 0.
+- This prevents two adjacent characters from being the same.
+- If rearrangement is impossible, return "".
+Important Condition:
+[maxFrequency \leq \frac{n+1}{2}]
+If this condition is false, return "".
+
+Complexity:
+- Time: (O(n)) – fixed 26 lowercase English letters.
+- Space: (O(1)) – fixed-size frequency array and heap.
+
+Key Points:
+- Greedy selects the most frequent character first.
+- Max Heap maintains maximum frequency.
+- Previous character is temporarily stored to avoid repetition.
+- Used when rearranging elements under adjacency constraints.
+Similar Pattern: Task Scheduler (LeetCode 621).
+*/
