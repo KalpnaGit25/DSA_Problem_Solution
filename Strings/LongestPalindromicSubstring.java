@@ -37,5 +37,28 @@ class Solution {
     }
 }
 
+## 5. Longest Palindromic Substring
+
+**Approach:** Expand Around Center (Two Pointers)
+
+- A palindrome reads the same forward and backward.
+- Consider every index as a possible center.
+- Check both odd-length and even-length palindromes.
+- Expand left and right while characters match.
+- Update the starting index and maximum length.
+
+**Important:**
+- Odd palindrome: `expand(s, i, i)`
+- Even palindrome: `expand(s, i, i + 1)`
+- Use `substring(start, start + maxLen)` to return the answer.
+
+**Complexity:**
+- Time: O(n²)
+- Space: O(1)
+
+**Key Concept:** Every palindrome has a center, so expanding around each possible center helps find the longest palindrome efficiently.
+
+
+
 
 
