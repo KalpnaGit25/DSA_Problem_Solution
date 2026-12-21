@@ -38,7 +38,27 @@ class Solution {
 }
 
 
-/*
 
 
-*/
+### LeetCode 567 – Permutation in String
+
+**Approach:** Fixed Size Sliding Window + Frequency Array
+
+**Logic:**
+1. Store character frequencies of `s1` in an array.
+2. Create a window of size `s1.length()` in `s2`.
+3. Maintain the window's character frequencies.
+4. Add the incoming character and remove the outgoing character.
+5. Compare both frequency arrays.
+6. If they match, return `true`; otherwise, return `false`.
+
+**Time Complexity:** O(26 × n) = O(n)
+
+**Space Complexity:** O(1)
+
+**Important:** No need to generate permutations. Just compare character frequencies.
+
+**Pattern:** Sliding Window + Hashing / Frequency Counting.
+
+
+
