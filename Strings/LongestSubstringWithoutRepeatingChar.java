@@ -24,3 +24,38 @@ class Solution {
         return maxLength;
     }
 }
+
+
+
+
+
+### 3. Longest Substring Without Repeating Characters
+
+**Approach:** Sliding Window + HashSet
+
+**Logic:**
+- Use two pointers: `left` and `right`.
+- Store unique characters in a HashSet.
+- Expand the window using `right`.
+- If a duplicate occurs, remove characters from the left until the window becomes valid.
+- Update the maximum substring length.
+
+**Formula:**
+`Window Length = right - left + 1`
+
+**Example:**
+- Input: `s = "abcabcbb"`
+- Output: `3`
+- Longest substring: `"abc"`
+
+**Complexity Analysis:**
+- Time Complexity: `O(n)`
+- Space Complexity: `O(min(n, charset))`
+
+**Key Concepts:**
+- Sliding Window
+- Two Pointers
+- HashSet
+- Duplicate Detection
+
+**Key Learning:** Maintain a window containing only unique characters to find the longest substring efficiently.
