@@ -20,3 +20,21 @@ class Solution {
         return nums[low];
     }
 }
+
+
+
+
+
+Find Minimum in Rotated Sorted Array
+- Pattern: Binary Search
+- Key idea: Compare middle element with the last element.
+- If nums[mid] > nums[high] → Search right half.
+- Otherwise → Search left half, including mid.
+- Stop when low == high.
+- Return nums[low].
+Time: O(log n)
+
+Space: O(1)
+
+Important: Use high = mid, not mid - 1, because mid itself can be the minimum.
+Remember: This solution works for a rotated sorted array with distinct elements.
