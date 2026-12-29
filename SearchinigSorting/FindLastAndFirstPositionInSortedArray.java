@@ -57,6 +57,35 @@ class Solution {
             }
         }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Find First and Last Position of Element
+- Pattern: Binary Search
+- Perform Binary Search twice.
+- First occurrence:
+  - If target found → ans = mid
+  - Search left → high = mid - 1
+- Last occurrence:
+  - If target found → ans = mid
+  - Search right → low = mid + 1
+- If target not found → return [-1, -1].
+Time Complexity: O(log n)
+
+Space Complexity: O(1)
+
         return ans;
     }
 }
