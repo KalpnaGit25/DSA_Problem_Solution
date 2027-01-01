@@ -27,3 +27,33 @@ class Solution {
         return before.next;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### 86. Partition List (Medium)
+
+**Approach:** Two Dummy Nodes
+
+- Create two lists: `before` and `after`.
+- Store nodes < x in the first list.
+- Store nodes >= x in the second list.
+- Preserve the original relative order.
+- Connect both lists at the end.
+- Set `large.next = null` to avoid unwanted links.
+
+**Complexity:**
+- Time: O(n)
+- Space: O(1)
+
+**Key Concept:** Stable Linked List Partitioning using Two Pointers.
